@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+    <metadata>
+        <!-- Required elements-->
+        <id>videopsalm</id>
+        <version>1.29.0</version>
+        <owners>Hery Zo</owners>
+        <authors>VideoPsalm project</authors>
+        <title>Videopsalm</title>
+        <copyright>© Videopsalm</copyright>
+        <projectUrl>https://videopsalm.org/</projectUrl>
+        <iconUrl>https://videopsalm.org/wp-content/uploads/2025/01/VideoPsalm_white-3-336x58.png</iconUrl>
+        <licenseUrl>https://www.gnu.org/philosophy/free-sw.en.html</licenseUrl>
+        <requireLicenseAcceptance>false</requireLicenseAcceptance>
+        <projectSourceUrl>https://github.com/Votry/chocolatey-packages</projectSourceUrl>
+        <docsUrl>https://myvideopsalm.weebly.com/how-to.html</docsUrl>
+        <tags>vidéoprojection chants versets biblique</tags>
+        <summary>Videopsalm is a tool for projecting videos and songs during worship services</summary>
+        <description>VideoPsalm is a free application designed for evangelical Protestant churches, in the form of mission-ware.
+                     Mission-ware is a play on the words missionary and software: I use VideoPsalm and pray for a missionary.
+        </description>
+        <releaseNotes>https://videopsalm.org/list-of-changes/</releaseNotes>
+    </metadata>
+    <files>
+        <file src="tools\chocolateyinstall.ps1" target="tools" />
+        <file src="tools\chocolateyuninstall.ps1" target="tools" />
+    </files>
+</package>
